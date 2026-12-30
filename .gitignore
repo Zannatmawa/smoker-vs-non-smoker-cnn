@@ -1,0 +1,22 @@
+# Dataset: download it separately (keep only the empty folders)
+dataset/original_dataset/*
+!dataset/original_dataset/.gitkeep
+dataset/split_dataset/*/*/*
+!dataset/split_dataset/*/*/.gitkeep
+*.zip
+
+# Trained models are large: share them through a GitHub Release
+models/*
+!models/.gitkeep
+
+# Hundreds of dataset photos used only for manual label checking
+results/label_review/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.DS_Store
